@@ -1,0 +1,9 @@
+# JANGAN masukkan database & rahasia ke Git
+dapuqite.db
+dapuqite.db-*
+.secret_key
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
